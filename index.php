@@ -67,7 +67,7 @@ require_once "_inc/app.php";
  <div id='rit'>
   <h3>...meh</h3>
   <a btn href="misc/?pg=1">privacy policy</a><br>
-  <a btn href="misc/?pg=0">EULA</a><br>
+  <a btn href="misc/">EULA</a><br>
   <a btn href="misc/?pg=2">uninstalling</a>
  </div>
 </div>

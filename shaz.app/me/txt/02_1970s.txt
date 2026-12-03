@@ -50,7 +50,7 @@ Back to Seattle cuz of my Dad's manic depression.
  Then somehow we got to go back to Japan - no idea why.
 Learned electronics a bit cuz
  my Dad would stop at Radio Shack with his free battery card.  So I got
-<img src="epk160.png">
+<img src="img/epk160.png">
 Electronic components on cardboard schematic graphics.
  Connected to springs to slip wires into.
  Electronics 101 in a box for kids.

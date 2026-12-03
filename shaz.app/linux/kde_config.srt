@@ -1,0 +1,127 @@
+1
+00:00:09,116 --> 00:00:11,946
+Welcome Center?  Skip.
+
+2
+00:00:12,283 --> 00:00:14,863
+Right click, Desktop and Wallpaper.
+
+3
+00:00:16,083 --> 00:00:19,633
+Do this so dumb folders don't show up on your desktop.
+
+4
+00:00:24,966 --> 00:00:27,456
+My favorite is Elarun.
+
+5
+00:00:31,049 --> 00:00:33,290
+Display Configuration.
+
+6
+00:00:33,950 --> 00:00:36,720
+Set up your monitors - you know the drill.
+
+7
+00:00:37,020 --> 00:00:39,610
+Turn off the dumb overview thing.
+
+8
+00:00:50,233 --> 00:00:58,783
+Right click Discover and Add to Favorites.  And let's toss out the weird ubuntu thing that kind of sits on top.
+
+9
+00:00:59,066 --> 00:01:02,006
+Now let's fix up taskbar and favorites.
+
+10
+00:01:32,866 --> 00:01:34,826
+Now we set up flatpak.
+
+11
+00:01:48,699 --> 00:01:51,880
+Gotta reboot - come on ubuntu...
+
+12
+00:01:52,166 --> 00:01:56,496
+Ok, add Flathub and make it your default installer.
+
+13
+00:02:08,500 --> 00:02:10,250
+Now we get Chrome.
+
+14
+00:02:18,833 --> 00:02:21,193
+Put it in your favorites.
+
+15
+00:02:33,133 --> 00:02:39,103
+Right click the toolbar, Show Panel Configuration.  Set up all the things.
+
+16
+00:02:40,563 --> 00:02:50,293
+Be careful here - only pick from the droplists or you can really wreck the taskbar.  Exit out of this crazy thing after the droplist picking.
+
+17
+00:02:50,600 --> 00:02:54,120
+pick a theme.  The default is good.  Surprise!
+
+18
+00:02:56,529 --> 00:02:59,709
+I Adjust All Fonts bigger cuz I'm old.
+
+19
+00:03:13,994 --> 00:03:15,454
+No Screen Locking!
+
+20
+00:03:17,695 --> 00:03:19,675
+weekly is plenty
+
+21
+00:03:26,644 --> 00:03:29,464
+i mean i already clicked shutdown so just do it
+
+22
+00:03:47,244 --> 00:03:51,924
+I don't know what KDE Wallet is but i don't think i like it.
+
+23
+00:03:56,333 --> 00:04:00,033
+Now for Flatseal - so our flatpaks don't just die.
+
+24
+00:04:14,316 --> 00:04:26,166
+I set up my flatpak sandbox wide open so all the flatpaks actually work - I trust everything I install - you can choose for yourself.
+
+25
+00:04:48,433 --> 00:04:54,793
+I keep my flatpak and apt installs in a Google doc I can paste into the shell.
+
+26
+00:05:32,458 --> 00:05:36,458
+scoot all the new apps into favorites and the taskbar.
+
+27
+00:05:37,633 --> 00:05:42,483
+Disk Usage Analyzer and System Monitor - show ya good stuff.
+
+28
+00:05:43,583 --> 00:05:49,403
+Multimedia.  Right click PianoCheetah, pin it to the taskbar.
+
+29
+00:05:56,498 --> 00:05:58,668
+There it is.  Ahhh.
+
+30
+00:06:00,016 --> 00:06:03,156
+drag your favorites around till they make sense to you.
+
+31
+00:06:16,900 --> 00:06:19,930
+fiiiiinally we can run PianoCheetah.
+
+32
+00:06:20,230 --> 00:06:27,280
+Actually, one more thing... nah, just kidding.  We play songs in the next video - don't worry :)

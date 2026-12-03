@@ -1,0 +1,57 @@
+get any old pc and a usb stick.
+- no need for a graphics card.
+- fb marketplace n ebay for an old pc
+- show usb stick on amazon
+
+This pc will be just for pianocheetah.
+- linux can coexist with windows but
+  that's way too dangerous and annoying.
+- If there's data to keep, move it to your main PC with that USB stick.
+
+find it's bios key
+- find the pc model on the barcode sticker
+- google "<model> bios key"
+
+download the linux installer (an .iso file)
+- from kubuntu.org/download
+- we're doing version 26.10 <= yy.mm but use the latest version
+- 3 minutes later
+
+write the .iso to usb stick
+- from etcher.balena.io
+- but we need an old version for kubuntu 26.10 :(
+  cuz modern etcher has bugs.
+- remember your usb stick name
+- this program writes that .iso onto the usb stick
+- ? minutes later
+
+Now on your pianocheetah pc
+put the usb stick in and reboot the pc holding down that bios key
+- bios menus work best with wired keyboards and mice or
+  a wireless usb to bluetooth stub keyboard or mouse works too.
+- set the "boot order" to make sure it boots off the USB stick before
+  any other disks
+- Put this USB stick's name at the top of the list
+- you may need to turn off fast boot and/or secure boot
+  these are little checkboxes somewhere in the dang menu
+- save and exit
+
+now the .iso on the usb stick boots
+- wait
+
+click "install kubuntu"
+- now you answer the installer questions
+  which language and variant, your wifi and password, yada yada yada...
+  you want "3rd party drivers" and any extra apps
+  pick your one disk to completely replace
+  username and password
+  name it penguin or the install fails (naw)
+  you don't wanna type your password at logon
+- reboot - hit ok
+- you're reminded to take out the usb stick
+
+Ya did it !!  Told ya.
+
+Give yourself a pat on the back and let's put linux to use.
+- Now you gotta configure KDE (kool desktop environment)
+  Why?  Cuz linux sigh.

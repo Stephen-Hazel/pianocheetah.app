@@ -1,0 +1,151 @@
+1
+00:00:11,466 --> 00:00:14,966
+Get any old PC and a USB stick.
+
+2
+00:00:15,266 --> 00:00:17,276
+No need for a graphics card.
+
+3
+00:00:17,576 --> 00:00:22,816
+Facebook Marketplace and eBay for an old PC
+
+4
+00:00:26,066 --> 00:00:28,896
+and a USB stick off Amazon.
+
+5
+00:00:32,766 --> 00:00:35,896
+This PC will be just for PianoCheetah.
+
+6
+00:00:36,300 --> 00:00:41,890
+Linux can coexist with Windows, but that's way too dangerous and annoying.
+
+7
+00:00:42,190 --> 00:00:46,920
+If there's data to keep, move it to your main PC with that USB stick.
+
+8
+00:00:47,533 --> 00:00:50,233
+Find its BIOS key.
+
+9
+00:00:50,533 --> 00:00:54,603
+Find the PC model on the barcode sticker.
+
+10
+00:00:54,903 --> 00:00:58,463
+Then google that model with BIOS key.
+
+11
+00:00:58,766 --> 00:01:02,216
+Download the Linux installer - an ISO file -
+
+12
+00:01:02,516 --> 00:01:06,096
+from kubuntu.org slash download.
+
+13
+00:01:06,396 --> 00:01:14,506
+We're doing version 26.10 - that's year dot month - but use the latest version.
+
+14
+00:01:18,100 --> 00:01:24,360
+Write the ISO to the USB stick with Etcher from etcher.balena.io.
+
+15
+00:01:24,660 --> 00:01:33,399
+It says flawless, but it's not.  We need an older version because this one fails to flash our ISO.  Come on, Windows...
+
+16
+00:01:53,066 --> 00:01:55,336
+Remember your USB stick name.
+
+17
+00:02:03,166 --> 00:02:07,166
+This program writes that ISO onto the USB stick.
+
+18
+00:02:11,666 --> 00:02:14,776
+Now on your PianoCheetah PC
+
+19
+00:02:15,076 --> 00:02:20,656
+put the USB stick in and reboot the PC holding down that BIOS key.
+
+20
+00:02:21,266 --> 00:02:32,386
+BIOS menus work best with hardwired keyboards and mice, or a wireless USB to Bluetooth stub keyboard - you know those things - and mouse.
+
+21
+00:02:32,686 --> 00:02:40,136
+You may want to turn off fast boot, and also turn off secure boot.
+
+22
+00:02:40,733 --> 00:02:45,933
+There are little check boxes or something to click on to do that.
+
+23
+00:02:46,233 --> 00:02:53,733
+The main thing is we're setting the boot order to make sure it boots off the USB stick before any other disks.
+
+24
+00:02:55,033 --> 00:02:58,553
+Put this USB stick's name at the top of the list.
+
+25
+00:03:06,533 --> 00:03:08,453
+Save and exit.
+
+26
+00:03:11,033 --> 00:03:14,533
+Now the ISO on the USB stick boots.
+
+27
+00:03:23,866 --> 00:03:26,756
+Hook up your wifi and password.
+
+28
+00:03:28,216 --> 00:03:33,196
+Click Install Kubuntu.  We're not gonna do that Try thing.  That's dumb.
+
+29
+00:03:33,999 --> 00:03:36,479
+Now you answer the installer questions.
+
+30
+00:03:36,779 --> 00:03:39,439
+Which language and variant?
+
+31
+00:03:43,999 --> 00:03:48,739
+You want third-party drivers and extra apps?  What the heck.
+
+32
+00:03:51,999 --> 00:03:55,769
+Pick your one disk to completely replace.
+
+33
+00:03:57,000 --> 00:03:59,950
+And the username and password.
+
+34
+00:04:03,000 --> 00:04:08,370
+Name it penguin or pengo or the install fails.  No, I'm just kidding.
+
+35
+00:04:10,899 --> 00:04:14,049
+You don't want to have to type your password at logon.
+
+36
+00:04:26,700 --> 00:04:29,260
+Ya did it!  Told ya.
+
+37
+00:04:29,799 --> 00:04:33,579
+Give yourself a pat on the back and let's put Linux to use.
+
+38
+00:04:37,200 --> 00:04:42,130
+Actually, we're not all done.  We still got to configure KDE.  That's the next video.

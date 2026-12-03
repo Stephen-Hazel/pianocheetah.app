@@ -59,7 +59,7 @@ These sprawled across the living room of my lonely apartment.
 MidiPlay and MidiComp.
 these were my new laser focus in coding.
 Hooked to my new fully weighted 76 key Ensoniq KS-32
-<img src="ks32.png">
+<img src="img/ks32.png">
 
 Good piano sounds on it (the rest sucked.)
 But it was a good solid keyboard.  My Peavey V3 made the sounds.
@@ -111,7 +111,7 @@ My work was no longer boring ass.
 Life blows up
 Closed on a 2 bedroom house.
  Got back together with Kathy & Carissa.
-<img src="skc.png">
+<img src="img/skc.png">
 Connor happened.
 Got married.
 So a 4 yr old and baby in a 2 bedroom...  Plus brand new crazy job.

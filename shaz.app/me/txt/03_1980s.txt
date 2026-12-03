@@ -40,7 +40,7 @@ It had sprites, dual mode graphics capabilities via
  split screens occuring on raster interrupts.
 I spent sooo much of my life learning about this machine.
 I don't regret it.
-<img src="room.png">
+<img src="img/room.png">
 
 I went from the tape drive to the disk drive.
 <img src="img/c64t.png">

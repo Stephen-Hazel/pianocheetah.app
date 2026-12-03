@@ -8,7 +8,8 @@ Yes I'm single :)  My piano and computer are in my living room.
 <h3>Components</h3>
 
 <b>Yamaha CP33</b>
-good weighted keys and flawless piano sound.  Now adays maybe a CP5 ?
+good weighted keys and flawless piano sound.  It's no longer sold.
+Maybe a new CP5 ?
 <img src="img/y_cp33.png">
 
 
@@ -17,8 +18,9 @@ pretttty fun.
 <img src="img/dtx522.jpg">
 
 
-<b>Roland RD-64</b> - chopped (aka "<i>shorty</i>")
-The CP33 feels better but shorty is my fave :)
+<b>Roland RD-64</b> - chopped
+I call this guy <b>shorty</b>.
+The CP33 feels better but shorty is my favorite.
 <img src="img/shorty.jpg">
 
 

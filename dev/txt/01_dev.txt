@@ -7,4 +7,13 @@ Here's the source:
 
 Here's my notes:
 <a pop href="do.html">do</a> - the ole to do list
- <a pop href="did.html">did</a> - more release notes than you wanna read
+<a pop href="did.html">did</a> - more release notes than you wanna read
+
+
+If you find a bug in pianocheetah (not unheard of),
+ hopefully my debug listing will tell me where it happened.
+
+Turn debugging on in the pianocheetah settings
+ - there's a checkbox for <b>trace to dbg.txt</b>
+
+ - you'll find it at /home/you/.var/app/app.shaz.pianocheetah/config/dbg.txt

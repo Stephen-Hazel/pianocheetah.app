@@ -1,6 +1,6 @@
 Let's get this thing installed !
 Got <a pop href="https://shaz.app/linux"
- >linux</a> installed yet?  Don't be a scaredy cat :)
+ >linux</a> ?  (Click me for easiest possible install)
 
  - hit KDE's Discover or Gnome's Software
 
@@ -8,13 +8,13 @@ Got <a pop href="https://shaz.app/linux"
 
  - click install
 
- - now it's in your start menu's <b>multimedia</b> menu
+ - now it's in your start menu's <b>multimedia</b> submenu
 
  - (uninstall with a right click on that start menu item)
 
 The first time you run PianoCheetah, you'll see MidiConfig...
 <img src="img/midicfg_2026.11.png">
-Where you pick each midi device's name and type.
+Where you pick each midi device's type and name.
 
  - if your device type isn't there, just pick <b>default</b>
 
@@ -29,7 +29,7 @@ Where you pick each midi device's name and type.
  - If a device is just extra or an output device makes no sound, just set the
    type to <b>OFF</b>
 
- - <b>syn</b> is a software synthesizer - pick it's audio device (top right)
+ - <b>syn</b> is a built in software synth.
 
 When you close MidiConfig, PianoCheetah will pop up.
 

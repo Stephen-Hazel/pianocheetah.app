@@ -5,4 +5,4 @@ how to uninstall pianocheetah
 
  - click "Delete settings and user data" button
 
-Thanks for trying it :)
+Thanks for trying it!  :)

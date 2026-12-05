@@ -1,9 +1,9 @@
 privacy policy
-The PianoCheetah app collects NO personal info.
+The PianoCheetah site and app collect NO personal info.
 
-Anything you email me is NOT shared - EVER.
+Nothing you email me is shared.
 
-The pianocheetah.app website collects data from Google's Interest-based
- advertising, like most websites.
+This site collects data from Google's interest-based advertising
+ like all websites.
 
-Contact Steve at <h3>sh@shaz.app</h3>
+Contact Steve at sh@shaz.app

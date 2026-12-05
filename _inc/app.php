@@ -3,7 +3,7 @@
 $ROOT = "pianocheetah.app";
 $DESC = "Learn songs on piano with simplified notes";
 $UC = [
-   "ar-lft" => "&#9664;",
+   "ar-lft" => "&#9668;",
    "ar-rit" => "&#9658;",
    "ar-up"  => "&#9650;",
    "ar-dn"  => "&#9660;",

@@ -1,36 +1,34 @@
-Let's get this thing installed !
-Got <a pop href="https://shaz.app/linux"
- >linux</a> ?  (Click me for easiest possible install)
+get it installed
+On <a pop href="https://shaz.app/linux"
+ >linux</a>
 
- - hit KDE's Discover or Gnome's Software
+ - open KDE's Discover or Gnome's Software
 
  - search: pianocheetah
 
  - click install
 
- - now it's in your start menu's <b>multimedia</b> submenu
+ - now it's in your start menu <b>multimedia</b> submenu
 
  - (uninstall with a right click on that start menu item)
 
-The first time you run PianoCheetah, you'll see MidiConfig...
+<h3>MidiConfig</h3>
+ pops up the first time.  Pick each midi device's type and name.
 <img src="img/midicfg_2026.11.png">
-Where you pick each midi device's type and name.
+ - type not listed?  pick DEFAULT.  type it's name.
 
- - if your device type isn't there, just pick <b>default</b>
+ - play your keyboard - its events show on the right, so you know it's
+   hooked up
 
- - playing an input device will show it's events on the right (so you know it's
-   ok)
+ - click an output device to hear middle c and a kick on it
 
- - click an output device in the list to hear middle c and a kick on it
+ - drag your favorite devices to the top (best feel / best sound)
 
- - scoot the devices so the best ones are at the top
-   (favorite feel / best sound)
+ - extra device, or an output with no sound?  set its type to <b>OFF</b>
 
- - If a device is just extra or an output device makes no sound, just set the
-   type to <b>OFF</b>
+ - <b>syn</b> is the built in synth.  It follows system volume.
 
- - <b>syn</b> is a built in software synth.
-
-When you close MidiConfig, PianoCheetah will pop up.
+Close MidiConfig and PianoCheetah starts.
+ Change devices later with the toolbar's <b>configure midi devices</b> button.
 
 Install complete !

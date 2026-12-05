@@ -28,3 +28,35 @@ Or you could play just the right hand - to the right of that red line.
 
 The real song looks like this - No thanks!!  I'm just a human.
 <img src="img/screen.png">
+
+
+what is pianocheetah ?
+<a pop href="https://youtu.be/AcMi8JGGisE?si=aY6TzMxCVMQs-viu"
+  >intro video</a>
+
+You play a song on your midi keyboard or drums.
+ The band plays along at your speed.
+
+ - <b>EZ notes</b> - each hand gets 1 note at a time and never moves.
+   10 keys max.
+
+ - notes are lined up with your fingers.  Green bar is where you are.
+
+ - the song waits for you.  Backing tracks follow your tempo and
+   velocity (how hard you hit).
+
+ - stop and start all you want.  The halts are gone when you play it back
+   and save it.
+
+ - piano parts and drum parts.
+<img src="img/drums_2026.12.png">
+
+ - any track of any midi file can be a song to learn.
+
+ - built in synth (<b>syn</b>) so there's no extra sound setup.
+
+Clair de Lune in EZ notes.  Vertical red line splits left and right hands.
+<img src="img/screen_ez.png">
+
+The real notes.  No thanks.
+<img src="img/screen.png">

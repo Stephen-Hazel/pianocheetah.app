@@ -2,10 +2,9 @@ end user license agreement
 PianoCheetah is <b>ThankyouWare</b>.
 
 Use it a month and you're `b`legally obligated`
- to email Steve `bg2`thank you`.
+ to email Steve `bg2`thank you`
 
 Steve is `b`legally obligated` to reply `bg2`you're welcome`
- and never share your email.
 
 Ok, really it's the MIT license - free and open source.
 

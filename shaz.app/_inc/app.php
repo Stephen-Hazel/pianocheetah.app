@@ -297,10 +297,13 @@ function doc ($dir)
       $out .= "\n";
    }
 
-## trail nav - link to next,home
+## trail nav - link to next,prev,home
    $out .= "<br>\n";
    if ($ipg+1 < count ($pLst))  $out .=
            "<a href='?pg=" . ($ipg+1) . "'>" . $UC['ar-rit'] . " next" .
+           "</a> &nbsp; &nbsp; ";
+   if ($ipg > 0)  $out .=
+           "<a href='?pg=" . ($ipg-1) . "'>" . $UC['ar-lft'] . " prev" .
            "</a> &nbsp; &nbsp; ";
    $out .= "<a href='../'>".$UC['home']." home</a>\n";
 

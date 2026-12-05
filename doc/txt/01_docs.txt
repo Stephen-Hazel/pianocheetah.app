@@ -10,20 +10,18 @@ You play a song on your midi keyboard or drums.
 
  - notes are lined up with your fingers.  Green bar is where you are.
 
- - the song waits for you.  Backing tracks follow your tempo and
-   velocity (how hard you hit).
+ - the song waits for you.  Band follows your tempo and velocity
+   (how hard you hit).
 
  - stop and start all you want.  The halts are gone when you play it back
    and save it.
 
- - piano parts and drum parts.
-<img src="img/drums_2026.12.png">
-
  - any track of any midi file can be a song to learn.
 
- - built in synth (<b>syn</b>) so there's no extra sound setup.
+ - built in synth (<b>syn</b>) so no extra sound setup.
 
-Clair de Lune in EZ notes.  Vertical red line splits left and right hands.
+Clair de Lune in EZ notes.
+The vertical red line splits left and right hands.
 <img src="img/screen_ez.png">
 
 The real notes.  No thanks.

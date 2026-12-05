@@ -8,7 +8,7 @@ Click the song list button and doubleclick a song.  Demos are in _demo.
 
 Right thumb on middle C.  Left thumb on the C below.
  That's the <b>only</b> position.
-photo of thumbs on the two C's
+<img src="img/midc.png">
 
 
 <h3>play - the finger</h3>

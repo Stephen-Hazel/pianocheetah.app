@@ -1,0 +1,83 @@
+playing a song
+3 ways to do a song:  <b>hear</b> it, <b>play</b> it, <b>practice</b> it.
+ The ear/finger/brain button flips between em.  So does <b>l</b>.
+<img src="img/mode_2026.12.png">
+
+Click the song list button and doubleclick a song.  Demos are in _demo.
+<img src="img/songlist_2026.12.png">
+
+Right thumb on middle C.  Left thumb on the C below.
+ That's the <b>only</b> position.
+photo of thumbs on the two C's
+
+
+<h3>play - the finger</h3>
+ You play the green arrow tracks.  Everything else is the band.
+ - hit the key under the <b>green dot</b>.  The song waits for you.
+   Chord?  Hit all of it.
+
+ - <b>red dot</b> = wrong key.  No harm, just hit the right one.
+
+ - the band follows your tempo and feel
+
+ - it's all recorded.  <b>.</b> hears it back, <b>s</b> saves,
+   <b>w</b> wipes.  The waits are gone in the saved song.
+<img src="img/playdots_2026.12.png">
+
+
+<h3>hear - the ear</h3>
+ Songs start here.  The whole song plays, your parts too.
+ - listen before you learn it.  <b>t</b> slows it down.
+
+ - play along all you want.  Nothing waits.
+
+ - jam on top:  right click a track's learn spot till it's <b>rec</b>.
+   What you play goes into that track live.
+
+
+<h3>practice - the brain</h3>
+ Loops and bugs - <a href="?pg=3">next page</a>.
+ Flip on around to the ear and you're back where you left play.
+
+
+<h3>tracks</h3>
+ A song has a track per sound.  This button flips between track controls
+ and fullscreen notes.
+<img src="img/track_2026.12.png">
+ - <b>learn</b> - click it:
+   empty = hear it,
+   green arrow = you play it.
+   Right click:  X = mute it, then rec, then back to empty.
+
+ - <b>hand</b> - RH or LH.  4RH = middle C's octave.  3LH = the one below.
+   A friend can play a duet on other octaves.
+
+ - <b>sound</b> - click to pick another
+
+ - <b>device/channel</b> - what plays it
+
+
+<h3>keys</h3>
+ F1 shows every shortcut.  Esc hides it.
+<img src="img/help_2026.12.png">
+ the main ones:
+<pre>
+ key      does
+ space    play / pause
+ 1        restart
+ 2  3     previous / next bar
+ lft rit  previous / next page  (loop in practice)
+ l        learn:  hear / play / practice
+ t        tempo:  60% / 80% / 100%
+ f2 f3    tempo down / up
+ f11 f12  transpose down / up
+ z  x     previous / next song
+ a        random song from your midi dir
+ c        note color:  scale / velocity / track
+ v        fullscreen
+ esc      quit
+</pre>
+ Hands on the piano?  Move a pedal or modwheel to pop this:
+<img src="img/keycmd_2026.12.png">
+ Set one to <b>keyCmd</b>.  Hold it and piano keys do the commands.
+ The keys are in pianocheetah/device/keycmd.txt

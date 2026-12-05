@@ -1,0 +1,38 @@
+practice mode
+Click the ear/finger/brain button till it's the <b>brain</b>.
+
+The song gets chopped into loops of about 4 bars, repeats skipped.
+ A loop goes round and round till you move on.
+
+ - lft / rit - previous / next loop
+
+ - b - hop to your buggiest loop
+
+ - / - hear the notes you're learning
+
+ - . - hear what you just played
+
+ - t - tempo 60% / 80% / 100%.  Start slow.
+
+
+<h3>bugs</h3>
+ Way off the beat at a spot?  It gets a bug.  Get it right and the
+ bug count drops.  Bugs are saved with the song so <b>b</b> always takes you
+ to your worst spot.
+<img src="img/practice_2026.12.png">
+
+Fresh start?  Click a loop marker and pick
+ <b>redo loops and erase all bug history</b>.
+
+
+<h3>recording</h3>
+ Everything you play is recorded with your tempo and feel.
+ - . - hear it back
+
+ - w - wipe it and try again
+
+ - s - save it.  It lands in song/done/date_time_songname/
+
+Saved songs are regular songs.  Play em, share em, song2wav em.
+
+More on how to practice: <a href="../practice">practice</a>

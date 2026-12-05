@@ -1,35 +1,3 @@
-what is a pianocheetah ??
-Hey man.  You remember guitar hero, right?
-Playing the guitar wasn't real, but it was fun.
-On drums it wasn't a game it was real :)
-And keyboards - <b>super DUUUMB</b> !
-Therefore...  pianocheetah !
-
- - for keyboards and drums.  (electric ones)
-
- - song notes are squished to 1 per hand max and your hands stay put.
-
- - notes are shown aligned to your fingers - normal people notation.
-
- - you set the tempo (time variation) and note velocities (feel).
-
- - background tracks play along with you at your tempo and velocity.
-
- - you can play a song with your feel as haltingly as you like and
-   the halts are gone when you play it back and save it.
-
-<a pop href="https://youtu.be/1Qh76D03y4Q?si=ruuBUk2K3O0F5FKU&t=155"
-  >intro video</a>
-
-Here's Clair de Lune.  Think you could play that?  Bet ya could.
-Or you could play just the right hand - to the right of that red line.
-<img src="img/screen_ez.png">
-
-
-The real song looks like this - No thanks!!  I'm just a human.
-<img src="img/screen.png">
-
-
 what is pianocheetah ?
 <a pop href="https://youtu.be/AcMi8JGGisE?si=aY6TzMxCVMQs-viu"
   >intro video</a>

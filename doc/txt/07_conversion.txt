@@ -1,0 +1,39 @@
+converters
+In the song list toolbar:
+
+ - <b>Song2Wav</b> - turns the picked song into a.wav in its dir.
+   Want mp3?  ffmpeg -i a.wav a.mp3
+
+ - <b>Sfz2Syn</b> - pick a dir of .sfz sounds to add to syn
+
+ - <b>Mod2Song</b> - pick a dir of old Amiga soundtracker .mod files.
+   Each becomes a song plus a syn soundset.  Like MidiImport, it
+   <b>moves</b> the files out and removes the dir.  Try song/_demo/_mod
+
+midi files and a.txt files turn into songs automatically.
+
+
+<h3>adding sounds to syn</h3>
+ Syn's sounds are the free <b>ARIA</b> set by <b>Garritan</b> (from
+ Microsoft's <b>Songsmith</b>).  Some general midi sounds are missing
+ and some are weak - like piano.
+
+Find .sfz sound sets online and run Sfz2Syn.
+ They show up in your sound list.
+ To remove one, delete its dir in pianocheetah/device/syn/
+
+A syn sound is
+ - a <b>soundset</b> dir holding
+
+ - <b>sound</b> dirs holding
+
+ - .wav files per note range / velocity range
+
+
+<h3>naming songs</h3>
+ I like  `bg0`group`_`bg1`rating`_`bg2`title`  where `bg1`rating` is
+ - a = awesome
+
+ - b = basic
+
+ - c = crappy (but maybe the beat or chords are good)

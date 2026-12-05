@@ -29,6 +29,6 @@ On <a pop href="https://shaz.app/linux"
  - <b>syn</b> is the built in synth.  It follows system volume.
 
 Close MidiConfig and PianoCheetah starts.
- Change devices later with the toolbar's <b>configure midi devices</b> button.
+Change devices later with the toolbar's <b>configure midi devices</b> button.
 
 Install complete !

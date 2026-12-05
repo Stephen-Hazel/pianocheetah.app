@@ -1,32 +1,23 @@
-pianocheetah's softsynth :)
-I don't have this fully doc'd yet.  Here's a few hints sigh.
+syn - the built in synth
+Not fully doc'd yet.  Some hints.
+
+Config file: pianocheetah/device/syn/env.txt
+ (docs are in it - cryptic ones)
 
 
-<h3>syn's main config file</h3>
- is at pianocheetah/device/syn/env.txt
-There's docs in it, cryptic ones.
-
-
-<h3>within pianocheetah</h3>
- tracks with a [ suffix set special voice parameters
+<h3>voice effects</h3>
+ Put a [ in a track name to add effects per note.
 
 trackname [vibr.1.2
-will set vibrato (pitch oscillation) with envelope's
- - level modulated by x1 control and
-
- - duration modulated by x2 control
-
+ vibrato (pitch wobble).  Level from control x1, duration from x2.
 
 trackname [vibr.1.2 pano.3.4
-will have 2 voices per note
- - 1st described above
-
- - 2nd doing pano (pan oscillation) with envelope controlled by
-   x3,x4 controls
+ 2 voices per note - that vibrato plus pano (pan wobble) using x3,x4.
 
 
-These specs are all in Stephenese but you might figure out some stuff from em.
-MAIN params of a syn "voice" <pre>
+<h3>the raw spec</h3>
+ In Stephenese.  Main params of a syn voice:
+<pre>
    osc:  oSnd, oKey, oCnt
          (0..nsounds-1, 21..108=0..87, -99..-99)
 
@@ -68,7 +59,7 @@ env (change over time)
       wow:      sin>fCut
       phaser:   sin>oCnt  (small amount)
       vibrato:  sin>oCnt  (larger amount)
-      tremelo:  sin>amp
+      tremolo:  sin>amp
 
       glide: glRate,glFrom
       glis?  (round and retrigger on next)

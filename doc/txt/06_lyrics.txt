@@ -1,0 +1,28 @@
+lyrics
+Lyrics in the midi file come along automatically.
+ Not there?  Add em a line at a time.
+<img src="img/lyrics_2026.12.png">
+
+ - copy the lyrics from a lyrics site into a text editor
+
+ - settings (toolbar) - check <b>bar# to clipboard for lyrics</b>
+
+ - play the song.  <i>Just</i> before each line starts, put your cursor at
+   the start of that line and hit ctrl-V.  That pastes the bar #.
+
+ - put a line saying
+<b>Lyric:</b>
+   at the top and save it as lyric.txt in the song's dir
+
+ - switch pianocheetah to a <i>different</i> song
+
+ - open the song's a.song in your text editor.  Find the
+<b>Lyric:</b>
+   section (below DrumMap:).  Paste your lines under it.
+   Leave the lines already there - those are your loops and bugs.
+   No Lyric: section?  Paste the whole file after the DrumMap: lines.
+
+<img src='img/lyric.png'>
+(pianocheetah adds those _ and / - ignore em)
+
+ - save and reload the song

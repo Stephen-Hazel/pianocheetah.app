@@ -1,33 +1,58 @@
-keeping your songs organized
-Your songs go in that pianocheetah directory you picked during install.
+getting songs
+Google "song title" midi.  Pick the best one.  Done.
 
-Don't keep every midi file in the universe here !!
-Keep those in a different directory to be searched.
+Then get it into pianocheetah one of these ways
+(all in the song list's toolbar - hover for tips):
+<img src="img/songtb_2026.12.png">
 
-pianocheetah should have only songs you DO play (or plan to play soon)
+ - <b>MidiImport</b> - pick a dir of midi files.  They become songs.
+   Give the dir a good name - it's used in your song list.
+   It <b>moves</b> the files out and removes the dir, so use a copy.
 
-There are 4 main directories:
+ - <b>Search</b> - got a giant midi collection?  Type in the filter box,
+   then click Search.  Hits land in song/found.
 
+ - <b>random song</b> - hit <b>a</b>.  Pick your midi dir once and it
+   plays you random ones.  Fun for finding new stuff.
+   (The first time, it indexes that dir.  Give it a minute.)
 
- - 1_learning
-   songs you're learning right now (daily-ish)
-
- - 2_repertoire
-   songs to keep in your fingers (on rotation weekly-ish)
-
- - 3_done
-   song you're done with but want to keep because of the loops and
-   notes you've made.  So you can pick them back up.
-
- - 4_queue
-   staging area for new songs you'll get to.
-
-<h3>clip</h3>
- - This is a dir of spare parts that are weaved into songs.
-   Drum clips, bass patterns, arpeggios, chord changes, and styles.
+Then pick a track to play (green arrow) and go.
 
 
-<h3>device</h3>
- - your midi hardware configuration
+<h3>your song list</h3>
+ - the filter box finds songs fast
 
- - all of syn's samples.  You can always add samples to syn :)
+ - drag songs (or Up/Down) to put them in your order.
+   Songs in subdirs list below.
+
+ - <b>Browse</b> opens the dir in your file browser to rename / delete /
+   make subdirs
+
+ - songs you <b>don't</b> play don't belong here.  Keep big midi piles
+   elsewhere.
+
+Keep it simple.  I use
+ - learning - songs I'm on now (daily-ish)
+
+ - repertoire - songs to keep in my fingers (weekly-ish)
+
+ - queue - next up
+
+
+<h3>where it all lives</h3>
+ ~/.var/app/app.shaz.pianocheetah/data/pianocheetah
+ - song - your songs
+
+ - clip - drum clips, bass patterns, etc for building songs
+
+ - device - midi device setup and syn's sounds
+
+Each song is a dir:
+ - <b>a.mid</b> - where it came from
+
+ - <b>a.song</b> - what pianocheetah uses.  It's plain text.
+
+ - <b>a.txt</b> - optional.  Notes typed as text.  Makes a.song.
+   See song/_demo/_txt
+
+Rename the dir and you've renamed the song.

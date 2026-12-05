@@ -12,7 +12,7 @@ require_once "_inc/app.php";
       ["get it",      "doc/?pg=1", "how do i get pianocheetah ?"],
       ["docs",        "doc",       "what does pianocheetah even do ?"],
       ["piano",       "piano",     "what kinda piano should I get ?"],
-      ["practice",    "practice",  "goin about piano practice"],
+      ["practice",    "practice",  "how to practice piano"],
       ["midi",        "midi",      "what the heck is MIDI ???"],
       ["open source", "dev",       "ya interested?"],
       ["linux",       "https://shaz.app/linux", "stuff about linux"],

@@ -295,15 +295,17 @@ function doc ($dir)
       $out .= "\n";
    }
 
-   ## trail nav - link to next,prev,home
+   ## trail nav - link to next,prev,home  (no next => home,prev)
    $out .= "<br>\n";
-   if ($ipg+1 < count ($pLst))  $out .=
-      "<a href='?pg=" . ($ipg+1) . "'>" . $UC['ar-rit'] . " next" .
-      "</a> &nbsp; &nbsp; ";
-   if ($ipg > 0)  $out .=
-      "<a href='?pg=" . ($ipg-1) . "'>" . $UC['ar-lft'] . " prev" .
-      "</a> &nbsp; &nbsp; ";
-   $out .= "<a href='../'>".$UC['home']." home</a>\n";
+   $hm = "<a href='../'>".$UC['home']." home</a>";
+   $pv = ($ipg > 0) ?
+      "<a href='?pg=" . ($ipg-1) . "'>" . $UC['ar-lft'] . " prev</a>" : '';
+   if ($ipg+1 < count ($pLst))
+      $out .= "<a href='?pg=" . ($ipg+1) . "'>" . $UC['ar-rit'] .
+              " next</a> &nbsp; &nbsp; " .
+              ($pv ? "$pv &nbsp; &nbsp; " : '') . "$hm\n";
+   else
+      $out .= $hm . ($pv ? " &nbsp; &nbsp; $pv" : '') . "\n";
 
    echo "$out\n<br><br>\n";
    pg_foot ();

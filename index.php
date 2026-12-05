@@ -32,14 +32,14 @@ require_once "_inc/app.php";
 <div id='blurb'><br>
  <h1>play rock on a synth on linux</h1>
  <br>
- We have computers.  We don't need 88 keys anymore!
+ We have computers.  We don't need 88 keys!
  <br><br>
 
- Play a song with your &nbsp;<b><i class='c9' id='feel'>feel</i></b> &nbsp;
+ Play songs with your &nbsp;<b><i class='c9' id='feel'>feel</i></b> &nbsp;
  on 10 keys max.
  <br><br>
 
- And the notes are cute and easy.
+ Cute, easy notes.
  <br><br>
 
  Oh, and it's <a href="misc/?pg=0"><img id="free" src="img/free.png"></a>

@@ -1,14 +1,12 @@
 end user license agreement
-PianoCheetah is <b>ThankyouWare</b>, a variation on FreeWare.
+PianoCheetah is <b>ThankyouWare</b>.
 
-If you use it for a month, you are `bbg0`legally obligated`
- to send Steve an email saying `ibg2`thank you`.
+Use it a month and you're `bbg0`legally obligated`
+ to email Steve `ibg2`thank you`.
 
-Steve in turn is `b`legally obligated` to reply to said email
- with `ibg2`you're welcome`
- and to never share said email with anyone.
+Steve is `b`legally obligated` to reply `ibg2`you're welcome`
+ and never share your email.
 
-
- - ok ok ok it's MIT license - pure open source
+Ok, really it's the MIT license - free and open source.
 
 Contact Steve at <h3>sh@shaz.app</h3>

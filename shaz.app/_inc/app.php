@@ -139,6 +139,7 @@ function pg_head ($ttl, $css, $js, $h = '', $q = '', $og = [])
                             ENT_QUOTES, 'UTF-8', false);
    $ogi = htmlspecialchars (aGet ($og, 'img', "https://$ROOT/img/og.png"),
                             ENT_QUOTES, 'UTF-8', false);
+   $fav = filemtime (__DIR__ . "/../img/favicon.png");  ## v= to not cache
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -159,7 +160,8 @@ function pg_head ($ttl, $css, $js, $h = '', $q = '', $og = [])
 <? } ?>
  <meta name="twitter:card" content="summary_large_image">
  <title><?= $ttl ?></title>
- <link href="https://<?= $ROOT ?>/img/favicon.png" rel="Shortcut Icon" />
+ <link href="https://<?= $ROOT ?>/img/favicon.png?v=<?= $fav ?>"
+       rel="Shortcut Icon" />
 <? if (! in_array (srvr (), ['localhost', '127.0.0.1']))
       require_once "google_tag_head.html";
 

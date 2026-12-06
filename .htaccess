@@ -3,7 +3,7 @@
 </IfModule>
 
 RewriteEngine On
-RewriteRule ^(img/)?favicon\.ico$ img/favicon.png [T=image/png,L]
+RewriteRule ^(.*/)?favicon\.ico$ img/favicon.png [T=image/png,L]
 
 RewriteCond %{HTTP_HOST} ^www\.pianocheetah\.app$ [NC]
 RewriteRule ^ https://pianocheetah.app%{REQUEST_URI} [R=301,L]

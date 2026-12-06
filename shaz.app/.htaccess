@@ -3,6 +3,8 @@
 </IfModule>
 
 RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(localhost|127\.0\.0\.1)$
+RewriteRule ^ - [L]
 RewriteRule ^(.*/)?index\.html$ https://shaz.app/$1 [R=301,L]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} !^shaz\.app$ [NC]

@@ -153,7 +153,8 @@ function pg_head ($ttl, $css, $js, $h = '', $q = '', $og = [])
  <meta name="twitter:card" content="summary_large_image">
  <title><?= $ttl ?></title>
  <link href="https://<?= $ROOT ?>/img/favicon.png" rel="Shortcut Icon" />
-<? require_once "google_tag_head.html";
+<? if (! in_array (srvr (), ['localhost', '127.0.0.1']))
+      require_once "google_tag_head.html";
 
    if (substr ($css, 0, 5) == 'jqui ') {
       $css = substr ($css, 5);

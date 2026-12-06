@@ -14,7 +14,7 @@ On <a pop href="https://youtu.be/g9PutsKX5is"
 
 <h3>MidiConfig</h3>
  pops up the first time.  Pick each midi device's type and name.
-<img src="img/midicfg_2026.11.png">
+<img src="img/midicfg.png">
  - type not listed?  pick DEFAULT.  type it's name.
 
  - play your keyboard - its events show on the right, so you know it's

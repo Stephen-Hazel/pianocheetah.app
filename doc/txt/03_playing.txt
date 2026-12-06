@@ -1,7 +1,7 @@
 playing a song
 3 ways to do a song:  <b>hear</b> it, <b>play</b> it, <b>practice</b> it.
  The ear/finger/brain button flips between em.  So does <b>l</b>.
-<img src="img/mode_2026.12.png">
+<img src="img/mode.png">
 
 Click the song list button and doubleclick a song.  Demos are in _demo.
 <img src="img/songlist_2026.12.png">

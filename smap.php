@@ -8,7 +8,6 @@ $self     = basename (__FILE__);
 
 $skip_dirs = [
    'shaz.app',
-   'zEtc',
    'tMidi',
    'download',
 ];

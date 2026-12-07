@@ -10,13 +10,12 @@ On <a pop href="https://youtu.be/g9PutsKX5is"
 
  - now it's in your start menu <b>multimedia</b> submenu
 
- - (uninstall with a right click on that start menu item)
+ - (right click that item to uninstall)
 
 <h3>MidiConfig</h3>
- pops up the first time.  Pick each midi device's type and name.
+ Pops up the first time.
+Pick each midi device's type and name.
 <img src="img/midicfg.png">
- - type not listed?  pick DEFAULT.  type it's name.
-
  - play your keyboard - its events show on the right, so you know it's
    hooked up
 
@@ -28,7 +27,6 @@ On <a pop href="https://youtu.be/g9PutsKX5is"
 
  - <b>syn</b> is the built in synth.  It follows system volume.
 
-Close MidiConfig and PianoCheetah starts.
-Change devices later with the toolbar's <b>configure midi devices</b> button.
+Close MidiConfig to start PianoCheetah.
 
 Install complete !

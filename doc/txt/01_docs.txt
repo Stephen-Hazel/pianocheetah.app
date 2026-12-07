@@ -21,7 +21,7 @@ You play a song on your midi keyboard or drums.
  - built in synth (<b>syn</b>) so no extra sound setup.
 
 Clair de Lune in EZ notes.
-The vertical red line splits left and right hands.
+Notes are in columns.  Vertical lines split left and right hands.
 <img src="img/screen_ez.png">
 
 The real notes.  No thanks.

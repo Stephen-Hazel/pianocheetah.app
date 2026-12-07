@@ -1,38 +1,41 @@
 playing a song
-3 ways to do a song:  <b>hear</b> it, <b>play</b> it, <b>practice</b> it.
- The ear/finger/brain button flips between em.  So does <b>l</b>.
-<img src="img/mode.png">
+ Click the song list button and doubleclick a song.
+Demos are in _demo.
+<img src="img/songlist.png">
 
-Click the song list button and doubleclick a song.  Demos are in _demo.
-<img src="img/songlist_2026.12.png">
-
-Right thumb on middle C.  Left thumb on the C below.
+Right thumb on middle C.  Left pinky on the C below.
  That's the <b>only</b> position.
 <img src="img/midc.png">
+
+3 stages to a song:
+<img src="img/hear.svg"> hear it,
+<img src="img/play.svg"> play it,
+<img src="img/prac.svg"> practice it.
+
+The ear/finger/brain button flips between em.  So does the <b>l</b>(earn) key.
+
+<h3>hear - the ear</h3>
+ Songs start here.  All the notes show.
+ - listen before you learn it.  the <b>t</b>(empo) key slows it down.
+
+ - nothing waits.  what you play goes into the 1st <b>rec</b> track you picked.
+
+ <img src="img/anim_hear.png">
 
 
 <h3>play - the finger</h3>
  You play the green arrow tracks.  Everything else is the band.
+ - the green bar is where you are.
+
  - hit the key under the <b>green dot</b>.  The song waits for you.
-   Chord?  Hit all of it.
 
  - <b>red dot</b> = wrong key.  No harm, just hit the right one.
 
- - the band follows your tempo and feel
+ - the band follows your tempo and velocity/feel
 
- - it's all recorded.  <b>.</b> hears it back, <b>s</b> saves,
-   <b>w</b> wipes.  The waits are gone in the saved song.
-<img src="img/playdots_2026.12.png">
-
-
-<h3>hear - the ear</h3>
- Songs start here.  The whole song plays, your parts too.
- - listen before you learn it.  <b>t</b> slows it down.
-
- - play along all you want.  Nothing waits.
-
- - jam on top:  right click a track's learn spot till it's <b>rec</b>.
-   What you play goes into that track live.
+ - it's all recorded.  Hit <b>.</b> to hear it back, <b>s</b> to save it,
+   <b>w</b> wipes it.  The pauses are gone.
+ <img src="img/anim_play.png">
 
 
 <h3>practice - the brain</h3>

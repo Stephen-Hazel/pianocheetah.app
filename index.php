@@ -45,6 +45,9 @@ require_once "_inc/app.php";
  Oh, and it's <a href="misc/?pg=0"><img id="free" src="img/free.png"></a>
  <br><br>
 
+ <span id='art'>art by:
+  <a btn pop href="https://www.sophiaarguelles.com/">Sophia Arguelles</a>
+ </span>
  <a id='go' class='nav-4' btn href="doc/">let's go</a>
 </div>
 </main>
@@ -59,12 +62,7 @@ require_once "_inc/app.php";
   email me:
   <a btn href="mailto:sh@shaz.app?subject=pianocheetah">sh@shaz.app</a><br>
   facebook:
-  <a btn pop href="https://facebook.com/PianoCheetah">blog</a><br>
-  mastodon:
-  <a btn pop rel="me" href="https://mastodon.social/@PianoCheetah"
-   >@PianoCheetah</a><br>
-  art by:
-  <a btn pop href="https://www.sophiaarguelles.com/">Sophia</a>
+  <a btn pop href="https://facebook.com/PianoCheetah">blog</a>
  </div>
  <div id='rit'>
   <h3>...meh</h3>

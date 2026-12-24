@@ -11,12 +11,6 @@
 </url>
 
 <url>
-  <loc>https://pianocheetah.app/dev/?pg=1</loc>
-  <lastmod>2026-01-10T22:04:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-<url>
   <loc>https://pianocheetah.app/doc/</loc>
   <lastmod>2025-11-06T02:42:21+00:00</lastmod>
   <priority>0.80</priority>
@@ -24,43 +18,43 @@
 
 <url>
   <loc>https://pianocheetah.app/doc/?pg=1</loc>
-  <lastmod>2026-01-10T21:02:45+00:00</lastmod>
+  <lastmod>2026-12-07T00:48:36+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://pianocheetah.app/doc/?pg=2</loc>
-  <lastmod>2026-01-10T17:13:55+00:00</lastmod>
+  <lastmod>2026-12-24T17:37:49+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://pianocheetah.app/doc/?pg=3</loc>
-  <lastmod>2026-01-10T19:55:22+00:00</lastmod>
+  <lastmod>2026-12-05T21:59:27+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://pianocheetah.app/doc/?pg=4</loc>
-  <lastmod>2025-12-14T21:03:03+00:00</lastmod>
+  <lastmod>2026-12-05T21:59:27+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://pianocheetah.app/doc/?pg=5</loc>
-  <lastmod>2025-12-16T15:41:55+00:00</lastmod>
+  <lastmod>2026-12-05T21:59:27+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://pianocheetah.app/doc/?pg=6</loc>
-  <lastmod>2026-01-10T17:54:24+00:00</lastmod>
+  <lastmod>2026-12-05T21:59:27+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://pianocheetah.app/</loc>
-  <lastmod>2026-11-09T15:43:31+00:00</lastmod>
+  <lastmod>2026-12-24T17:42:10+00:00</lastmod>
   <priority>1.00</priority>
 </url>
 
@@ -126,13 +120,13 @@
 
 <url>
   <loc>https://pianocheetah.app/misc/?pg=1</loc>
-  <lastmod>2025-11-08T16:58:24+00:00</lastmod>
+  <lastmod>2026-12-05T21:14:43+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://pianocheetah.app/misc/?pg=2</loc>
-  <lastmod>2025-11-08T16:59:11+00:00</lastmod>
+  <lastmod>2026-12-05T21:19:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
@@ -144,13 +138,13 @@
 
 <url>
   <loc>https://pianocheetah.app/piano/?pg=1</loc>
-  <lastmod>2025-12-18T16:01:05+00:00</lastmod>
+  <lastmod>2026-12-03T15:38:46+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://pianocheetah.app/piano/?pg=2</loc>
-  <lastmod>2025-12-21T21:38:54+00:00</lastmod>
+  <lastmod>2026-12-03T15:42:06+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 

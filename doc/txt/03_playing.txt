@@ -1,48 +1,11 @@
 playing a song
  Click the song list button and doubleclick a song.
-Demos are in _demo.
+Demos are in _demo.  Songs at the top level can be moved up/down by dragging
 <img src="img/songlist.png">
 
 Right thumb on middle C.  Left pinky on the C below.
- That's the <b>only</b> position.
+The <b>only</b> position.
 <img src="img/midc.png">
-
-3 stages to a song:
-<img src="img/hear.svg"> hear it,
-<img src="img/play.svg"> play it,
-<img src="img/prac.svg"> practice it.
-  <small>(art by
-  <a pop href="https://www.sophiaarguelles.com/">Sophia Arguelles</a>)</small>
-
-The ear/finger/brain button flips between em.  So does the <b>l</b>(earn) key.
-
-<h3>hear - the ear</h3>
- Songs start here.  All the notes show.
- - listen before you learn it.  the <b>t</b>(empo) key slows it down.
-
- - nothing waits.  what you play goes into the 1st <b>rec</b> track you picked.
-
- <img src="img/anim_hear.png">
-
-
-<h3>play - the finger</h3>
- You play the green arrow tracks.  Everything else is the band.
- - the green bar is where you are.
-
- - hit the key under the <b>green dot</b>.  The song waits for you.
-
- - <b>red dot</b> = wrong key.  No harm, just hit the right one.
-
- - the band follows your tempo and velocity/feel
-
- - it's all recorded.  Hit <b>.</b> to hear it back, <b>s</b> to save it,
-   <b>w</b> wipes it.  The pauses are gone.
- <img src="img/anim_play.png">
-
-
-<h3>practice - the brain</h3>
- Loops and bugs - <a href="?pg=3">next page</a>.
- Flip on around to the ear and you're back where you left play.
 
 
 <h3>tracks</h3>
@@ -62,26 +25,54 @@ The ear/finger/brain button flips between em.  So does the <b>l</b>(earn) key.
  - <b>device/channel</b> - what plays it
 
 
+<h3>3 stages to a song</h3>
+<img src="img/hear.svg" width="64"> hear it,
+  <img src="img/play.svg" width="64"> play it,
+  <img src="img/prac.svg" width="64"> practice it.
+  <small>(art by
+  <a pop href="https://www.sophiaarguelles.com/">Sophia Arguelles</a>)</small>
+
+The ear/finger/brain button flips between em.  Or hit <b>l</b>(earn)
+
+
+<h3>hear - the ear</h3>
+ Songs start here.  All the notes show and nothing waits.
+ - listen to the different tracks listed on the left.
+
+ - click a green arrow into the Lrn column to learn those tracks
+
+ <img src="img/anim_hear.png">
+
+
+<h3>play - the finger</h3>
+ You play the green arrow tracks.  Everything else is the band.
+ - the green bar is where you are.
+
+ - hit the key under the <b>green dot</b>.  The song waits for you.
+
+ - <b>red dot</b> = wrong key.  No harm, just hit the right one.
+
+ - the band follows your tempo and velocity/feel
+
+ - it's all recorded.  Hit <b>.</b> to hear it back.  The pauses are gone.
+   <b>s</b> to save it, <b>w</b> wipes it.
+
+<img src="img/anim_play.png">
+
+
+<h3>practice - the brain</h3>
+ Loops and bugs - we'll talk about those later
+Flip on around to the ear and you're back where you left play.
+<img src="img/anim_prac.png">
+
+
+
 <h3>keys</h3>
  F1 shows every shortcut.  Esc hides it.
 <img src="img/help_2026.12.png">
- the main ones:
-<pre>
- key      does
- space    play / pause
- 1        restart
- 2  3     previous / next bar
- lft rit  previous / next page  (loop in practice)
- l        learn:  hear / play / practice
- t        tempo:  60% / 80% / 100%
- f2 f3    tempo down / up
- f11 f12  transpose down / up
- z  x     previous / next song
- a        random song from your midi dir
- c        note color:  scale / velocity / track
- v        fullscreen
- esc      quit
-</pre>
+
+
+<h3>controls</h3>
  Hands on the piano?  Move a pedal or modwheel to pop this:
 <img src="img/keycmd_2026.12.png">
  Set one to <b>keyCmd</b>.  Hold it and piano keys do the commands.

@@ -62,7 +62,9 @@ require_once "_inc/app.php";
   <a btn pop href="https://facebook.com/PianoCheetah">blog</a><br>
   mastodon:
   <a btn pop rel="me" href="https://mastodon.social/@PianoCheetah"
-   >@PianoCheetah</a>
+   >@PianoCheetah</a><br>
+  art by:
+  <a btn pop href="https://www.sophiaarguelles.com/">Sophia</a>
  </div>
  <div id='rit'>
   <h3>...meh</h3>

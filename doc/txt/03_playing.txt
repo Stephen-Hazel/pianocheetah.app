@@ -11,6 +11,8 @@ Right thumb on middle C.  Left pinky on the C below.
 <img src="img/hear.svg"> hear it,
 <img src="img/play.svg"> play it,
 <img src="img/prac.svg"> practice it.
+  <small>(art by
+  <a pop href="https://www.sophiaarguelles.com/">Sophia Arguelles</a>)</small>
 
 The ear/finger/brain button flips between em.  So does the <b>l</b>(earn) key.
 

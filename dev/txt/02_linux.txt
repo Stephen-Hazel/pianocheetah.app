@@ -4,20 +4,18 @@ desc: PianoCheetah is built on linux - installing linux, settings, apps, flatpak
 PianoCheetah is made on linux, for linux.
 More about linux over on shaz.app:
 
- - <a pop href="https://shaz.app/linux/">I will NEEEVER install linux !!</a>
-   - installing it
+installing it -
+ <a pop href="https://shaz.app/linux/">I will NEEEVER install linux !!</a>
 
- - <a pop href="https://shaz.app/linux/?pg=1">kubuntu tweaks</a>
-   - settings to set
+settings to set -
+ <a pop href="https://shaz.app/linux/?pg=1">kubuntu tweaks</a>
 
- - <a pop href="https://shaz.app/linux/?pg=2">Steve's favorite ones</a>
-   - apps
+apps - <a pop href="https://shaz.app/linux/?pg=2">Steve's favorite ones</a>
 
- - <a pop href="https://shaz.app/linux/?pg=3">flatpak in CLI</a>
-   - fp2sh
+fp2sh - <a pop href="https://shaz.app/linux/?pg=3">flatpak in CLI</a>
 
- - <a pop href="https://shaz.app/linux/?pg=4">my thoughts on coding
-   on linux</a>
+coding -
+ <a pop href="https://shaz.app/linux/?pg=4">my thoughts on coding on linux</a>
 
- - <a pop href="https://shaz.app/linux/?pg=5">your app on all linuxes</a>
-   - flatpak
+flatpak -
+ <a pop href="https://shaz.app/linux/?pg=5">your app on all linuxes</a>

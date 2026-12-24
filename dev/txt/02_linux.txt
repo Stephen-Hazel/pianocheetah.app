@@ -1,7 +1,6 @@
 pianocheetah n linux
 desc: PianoCheetah is built on linux - installing linux, settings, apps, flatpak on the command line, coding and packaging your app with flatpak.
 
-PianoCheetah is made on linux, for linux.
 More about linux over on shaz.app:
 
 <a pop href="https://shaz.app/linux/">installing it</a> -

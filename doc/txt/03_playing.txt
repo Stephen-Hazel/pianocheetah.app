@@ -32,7 +32,7 @@ The <b>only</b> position.
 
 The ear/finger/brain button flips between em.  Or hit <b>l</b>(earn)
 art by:
-  <a class='nav-11' btn pop href="https://www.sophiaarguelles.com/"
+  <a class='nav-11 jag' btn pop href="https://www.sophiaarguelles.com/"
    >Sophia</a>
 
 

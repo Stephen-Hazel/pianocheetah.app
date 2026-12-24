@@ -15,7 +15,6 @@ require_once "_inc/app.php";
       ["practice",    "practice",  "how to practice piano"],
       ["midi",        "midi",      "what the heck is MIDI ???"],
       ["open source", "dev",       "ya interested?"],
-      ["linux",       "https://shaz.app/linux", "stuff about linux"],
       ["meee",        "https://shaz.app/me",    "bout Steve"]
    ]); ?>
 <span id='logotxt'><center><span

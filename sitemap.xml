@@ -11,6 +11,12 @@
 </url>
 
 <url>
+  <loc>https://pianocheetah.app/dev/?pg=1</loc>
+  <lastmod>2026-12-24T19:23:02+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
   <loc>https://pianocheetah.app/doc/</loc>
   <lastmod>2025-11-06T02:42:21+00:00</lastmod>
   <priority>0.80</priority>
@@ -24,7 +30,7 @@
 
 <url>
   <loc>https://pianocheetah.app/doc/?pg=2</loc>
-  <lastmod>2026-12-24T17:37:49+00:00</lastmod>
+  <lastmod>2026-12-24T19:14:26+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 
@@ -54,7 +60,7 @@
 
 <url>
   <loc>https://pianocheetah.app/</loc>
-  <lastmod>2026-12-24T17:42:10+00:00</lastmod>
+  <lastmod>2026-12-24T19:23:02+00:00</lastmod>
   <priority>1.00</priority>
 </url>
 

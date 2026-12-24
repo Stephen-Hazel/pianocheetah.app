@@ -46,7 +46,8 @@ require_once "_inc/app.php";
  <br><br>
 
  <span id='art'>art by:
-  <a btn pop href="https://www.sophiaarguelles.com/">Sophia Arguelles</a>
+  <a class='nav-1' btn pop href="https://www.sophiaarguelles.com/"
+   >Sophia Arguelles</a>
  </span>
  <a id='go' class='nav-4' btn href="doc/">let's go</a>
 </div>

@@ -217,9 +217,9 @@ body.mobl #logotxt {font-size: 2em;}
       35.7% 84%, 28.6% 98%, 21.4% 88%, 14.3% 99%, 7.1% 76%, 0% 100%, 12% 78%,
       0% 50%, 12% 22%);
 }
-.jag.nav-11:hover {         /* hover = next color (wraps to 0) */
+.jag.nav-11:hover {         /* hover = previous color */
    color: black !important;
-   background: var(--red) !important;
+   background: var(--pur) !important;
 }
 
 /* footer#1 - fancy 1st footer row w me/addr/contact */

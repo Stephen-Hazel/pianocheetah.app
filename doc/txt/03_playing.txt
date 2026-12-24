@@ -29,11 +29,11 @@ The <b>only</b> position.
 <img src="img/hear.svg" width="64"> hear it,
   <img src="img/play.svg" width="64"> play it,
   <img src="img/prac.svg" width="64"> practice it.
-  art by:
-  <a class='nav-11' btn pop href="https://www.sophiaarguelles.com/"
-   >Sophia</a>
 
 The ear/finger/brain button flips between em.  Or hit <b>l</b>(earn)
+art by:
+  <a class='nav-11' btn pop href="https://www.sophiaarguelles.com/"
+   >Sophia</a>
 
 
 <h3>hear - the ear</h3>

@@ -29,8 +29,9 @@ The <b>only</b> position.
 <img src="img/hear.svg" width="64"> hear it,
   <img src="img/play.svg" width="64"> play it,
   <img src="img/prac.svg" width="64"> practice it.
-  <small>(art by
-  <a pop href="https://www.sophiaarguelles.com/">Sophia Arguelles</a>)</small>
+  art by:
+  <a class='nav-11' btn pop href="https://www.sophiaarguelles.com/"
+   >Sophia</a>
 
 The ear/finger/brain button flips between em.  Or hit <b>l</b>(earn)
 
